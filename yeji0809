@@ -1,0 +1,7 @@
+echo "#예지" >> README.md 
+git init 
+git add README.md 
+git commit -m "첫번째 커밋" 
+git Branch -M main 
+git 원격 추가 오리진 https://github.com/yeji0123/yeji.git
+ git push -u 오리진 메인
